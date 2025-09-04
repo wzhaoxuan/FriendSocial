@@ -1,4 +1,4 @@
-# Laravel Blog Application
+# Welcome to FriendSocial!
 
 A simple blog platform built with Laravel, supporting user registration, authentication, posts, comments, and likes.
 
